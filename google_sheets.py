@@ -76,7 +76,7 @@ def add_entries(entries: list, day_type: str = "rest", credentials_path: str = "
         ])
 
     sheet.append_rows(rows)
-    print(f"✅ Added {len(rows)} entries to Google Sheet")
+    print(f"Added {len(rows)} entries to Google Sheet")
     return rows
 
 
